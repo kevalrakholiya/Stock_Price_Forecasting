@@ -1,0 +1,61 @@
+{
+  "config": {
+    "target": "Adj_Close",
+    "horizon": 10,
+    "lags": 12,
+    "units": 32,
+    "epochs": 15,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "scale": true,
+    "max_p": 3,
+    "max_d": 1,
+    "max_q": 3,
+    "residual_window": 500,
+    "acf_lags": 12,
+    "seed": 42
+  },
+  "metrics": {
+    "lstm+arima": {
+      "mse": 67.30145227090841,
+      "rmse": 8.203746233941443,
+      "mae": 7.390901699933647,
+      "mape": 0.8264756052077715
+    },
+    "lstm": {
+      "mse": 121.16192379419167,
+      "rmse": 11.007357711739528,
+      "mae": 9.420353778760944,
+      "mape": 1.0463351654946227
+    },
+    "arima": {
+      "mse": 62.4171080595125,
+      "rmse": 7.900449864375604,
+      "mae": 6.905378487539747,
+      "mape": 0.773151738995348
+    },
+    "naive": {
+      "mse": 65.30618732041785,
+      "rmse": 8.081224370132155,
+      "mae": 6.930010800000014,
+      "mape": 0.7763968726782369
+    }
+  },
+  "details": {
+    "lstm+arima": {
+      "residual_arima_order": [
+        1,
+        1,
+        1
+      ],
+      "next_day_forecast": 899.2871371780025
+    },
+    "arima": {
+      "arima_order": [
+        0,
+        1,
+        1
+      ]
+    }
+  }
+}
