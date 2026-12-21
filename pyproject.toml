@@ -1,0 +1,19 @@
+[project]
+name = "stock-price-forecasting"
+version = "1.0.0"
+description = "Hybrid LSTM + ARIMA stock price forecasting with walk-forward backtesting"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["Hybrid_Model_For_Forecasting.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

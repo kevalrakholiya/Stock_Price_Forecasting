@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.env
+
+# Run artifacts
+outputs/
+*.keras
+*.h5
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

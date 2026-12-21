@@ -1,0 +1,21 @@
+# Hyperparameters used for the results in the README.
+# Run with: python -m forecasting --data Dataset_01.csv --config configs/default.yaml
+target: Adj_Close
+horizon: 10          # trading days held out for testing
+
+# LSTM
+lags: 12
+units: 32
+epochs: 15
+batch_size: 32
+learning_rate: 0.001
+scale: true
+
+# ARIMA on LSTM residuals (order picked by AIC)
+max_p: 3
+max_d: 1
+max_q: 3
+residual_window: 500
+acf_lags: 12
+
+seed: 42
