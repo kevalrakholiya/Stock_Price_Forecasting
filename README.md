@@ -220,3 +220,11 @@ The tests use synthetic series, so they run in seconds. They check the windowing
 ## Methodology
 
 A detailed explanation of LSTM, ARIMA and each step of the pipeline is in [docs/methodology.md](docs/methodology.md).
+
+---
+
+## Author
+
+**Keval Rakholiya**: designed and built this project end to end, from data preparation and modeling through testing, CI and documentation.
+
+[Portfolio](https://kevalrakholiya.com) · [LinkedIn](https://www.linkedin.com/in/kevalrakholiya/) · [GitHub](https://github.com/kevalrakholiya)
